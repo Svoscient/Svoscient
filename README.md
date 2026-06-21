@@ -1,4 +1,5 @@
 ## Hi there 👋
+### 你要像大象一样，永远永远屹立不倒，因为大象一旦倒下，它就再也起不来了。当它倒下的那刻就是它生命终结的时刻。
 
 <!--
 **Svoscient/Svoscient** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
